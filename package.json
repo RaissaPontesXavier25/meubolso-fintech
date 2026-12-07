@@ -1,0 +1,14 @@
+{
+  "name": "meubolso-fintech",
+  "version": "1.0.0",
+  "description": "MeuBolso: tela de visão geral da fintech de finanças pessoais, feita com HTML e Tailwind CSS (FIAP).",
+  "author": "Raissa Pontes Xavier",
+  "license": "MIT",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./css/style.css",
+    "dev": "tailwindcss -i ./src/input.css -o ./css/style.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

@@ -1,0 +1,71 @@
+/*
+  MeuBolso | Arquivo fonte do Tailwind CSS
+  Este arquivo é compilado para css/style.css com o comando:
+  npx tailwindcss -i ./src/input.css -o ./css/style.css
+*/
+
+/* Fonte Inter salva localmente, para a página abrir igual mesmo sem internet */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('../assets/fonts/inter-latin-wght-normal.woff2') format('woff2');
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-feature-settings: 'tnum' 1;
+  }
+}
+
+/* Componentes reaproveitados em toda a tela (padrão visual do MeuBolso) */
+@layer components {
+  .card {
+    @apply rounded-2xl border border-line bg-white shadow-soft;
+  }
+
+  .card-title {
+    @apply text-base font-bold tracking-tight text-ink sm:text-[17px];
+  }
+
+  .btn {
+    @apply inline-flex h-11 items-center justify-center gap-2 whitespace-nowrap rounded-xl px-3 text-[13px] sm:px-5 sm:text-sm font-semibold transition focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-soft;
+  }
+
+  .btn-primary {
+    @apply btn bg-brand text-white hover:bg-brand-light;
+  }
+
+  .btn-secondary {
+    @apply btn border border-line bg-white text-ink hover:border-brand hover:text-brand;
+  }
+
+  .nav-link {
+    @apply flex items-center gap-3 rounded-xl px-3 py-2.5 text-[14.5px] text-brand-text transition hover:bg-brand-hover hover:text-white;
+  }
+
+  .nav-link-active {
+    @apply bg-brand-hover font-semibold text-white;
+  }
+
+  .nav-label {
+    @apply px-3 pb-2 text-[11px] font-semibold uppercase tracking-widest text-brand-muted;
+  }
+
+  .icon-box {
+    @apply grid h-10 w-10 shrink-0 place-items-center rounded-xl;
+  }
+
+  .link {
+    @apply text-sm font-semibold text-brand hover:underline;
+  }
+
+  .bottom-link {
+    @apply flex flex-col items-center gap-1 py-2 text-[11px] font-medium text-ink-muted;
+  }
+}
